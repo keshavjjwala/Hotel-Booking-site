@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Indian Heritage Theme - Warm & Royal */
+    --background: 40 30% 97%;
+    --foreground: 25 30% 15%;
+
+    --card: 40 25% 95%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 40 25% 95%;
+    --popover-foreground: 25 30% 15%;
+
+    /* Royal Gold */
+    --primary: 42 70% 45%;
+    --primary-foreground: 40 30% 98%;
+
+    /* Deep Maroon */
+    --secondary: 350 55% 35%;
+    --secondary-foreground: 40 30% 98%;
+
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Accent - Royal Blue */
+    --accent: 210 55% 40%;
+    --accent-foreground: 40 30% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 85%;
+    --ring: 42 70% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom Colors */
+    --gold: 42 70% 45%;
+    --gold-light: 42 60% 60%;
+    --gold-dark: 42 80% 35%;
+    --maroon: 350 55% 35%;
+    --maroon-light: 350 45% 45%;
+    --cream: 40 30% 97%;
+    --cream-dark: 35 25% 90%;
+    --terracotta: 15 60% 50%;
+    --royal-blue: 210 55% 40%;
+
+    /* Gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(42, 70%, 50%), hsl(42, 80%, 35%));
+    --gradient-maroon: linear-gradient(135deg, hsl(350, 45%, 45%), hsl(350, 55%, 30%));
+    --gradient-hero: linear-gradient(135deg, hsla(350, 55%, 25%, 0.9), hsla(25, 30%, 15%, 0.85));
+    --gradient-card: linear-gradient(180deg, hsla(40, 30%, 100%, 0.8), hsla(40, 25%, 95%, 0.95));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -2px hsla(25, 30%, 15%, 0.1);
+    --shadow-medium: 0 8px 30px -4px hsla(25, 30%, 15%, 0.15);
+    --shadow-gold: 0 4px 20px -2px hsla(42, 70%, 45%, 0.3);
+
+    /* Font Families */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 30% 8%;
+    --foreground: 40 30% 95%;
+
+    --card: 25 25% 12%;
+    --card-foreground: 40 30% 95%;
+
+    --popover: 25 25% 12%;
+    --popover-foreground: 40 30% 95%;
+
+    --primary: 42 70% 50%;
+    --primary-foreground: 25 30% 10%;
+
+    --secondary: 350 45% 45%;
+    --secondary-foreground: 40 30% 98%;
+
+    --muted: 25 20% 18%;
+    --muted-foreground: 35 15% 60%;
+
+    --accent: 210 50% 50%;
+    --accent-foreground: 40 30% 98%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 42 70% 50%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  .heading-display {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight;
+    font-family: var(--font-heading);
+  }
+
+  .heading-section {
+    @apply text-3xl md:text-4xl font-bold;
+    font-family: var(--font-heading);
+  }
+
+  .heading-card {
+    @apply text-xl md:text-2xl font-semibold;
+    font-family: var(--font-heading);
+  }
+
+  .gradient-gold {
+    background: var(--gradient-gold);
+  }
+
+  .gradient-maroon {
+    background: var(--gradient-maroon);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+
+  /* Indian Pattern Decorative Element */
+  .pattern-indian {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L35 15L50 15L38 24L43 40L30 30L17 40L22 24L10 15L25 15Z' fill='%23D4A84B' fill-opacity='0.05'/%3E%3C/svg%3E");
+  }
+
+  /* Mandala-inspired border */
+  .border-ornate {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--background), var(--background)) padding-box,
+                var(--gradient-gold) border-box;
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Card hover effect */
+  .card-hover {
+    @apply transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-medium;
+  }
+
+  /* Button styles */
+  .btn-gold {
+    @apply px-6 py-3 rounded-lg font-medium text-primary-foreground transition-smooth;
+    background: var(--gradient-gold);
+  }
+
+  .btn-gold:hover {
+    @apply opacity-90 shadow-gold;
+    transform: translateY(-2px);
+  }
+
+  .btn-outline-gold {
+    @apply px-6 py-3 rounded-lg font-medium border-2 border-primary text-primary bg-transparent transition-smooth;
+  }
+
+  .btn-outline-gold:hover {
+    @apply bg-primary text-primary-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
